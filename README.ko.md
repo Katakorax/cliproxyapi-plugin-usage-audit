@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">English</a> · <b>한국어</b></p>
+<p align="center"><a href="README.md">English</a> · <b>한국어</b> · <a href="README.zh.md">简体中文</a></p>
 
 <div align="center">
   <h1>cliproxyapi-plugin-usage-audit</h1>
